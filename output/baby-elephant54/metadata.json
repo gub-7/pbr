@@ -1,0 +1,23 @@
+{
+  "input_mesh": "BabyElephant_GLB.glb",
+  "rotation_degrees_xyz": [
+    90.0,
+    0.0,
+    0.0
+  ],
+  "rotation_order": "X->Y->Z",
+  "target_studs": 24,
+  "catalog": "popup.json",
+  "voxelizer_backend": "floodfill",
+  "grid_dimensions": {
+    "studs": [
+      16,
+      24
+    ],
+    "plates": 55
+  },
+  "color_parameters": {
+    "gray_threshold": 10.0,
+    "method": "perceptual"
+  }
+}

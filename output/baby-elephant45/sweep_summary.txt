@@ -1,0 +1,19 @@
+Parameter Sweep Summary
+============================================================
+
+Input mesh: BabyElephant_GLB.glb
+Catalog: popup.json
+Target studs: 64
+
+Gray threshold values tested: [5.0, 10.0, 15.0, 20.0]
+
+Output directories:
+  - threshold_5.0/
+  - threshold_10.0/
+  - threshold_15.0/
+  - threshold_20.0/
+
+To compare results:
+  1. Open each threshold_*/model.ldr in an LDraw viewer
+  2. Compare color distribution in each threshold_*/bom.csv
+  3. Review metadata in each threshold_*/metadata.json

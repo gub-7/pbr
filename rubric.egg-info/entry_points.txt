@@ -1,0 +1,2 @@
+[console_scripts]
+rubric = rubric.cli:main

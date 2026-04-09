@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubric API - Frontend Example</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .upload-area {
+            border: 3px dashed #667eea;
+            border-radius: 10px;
+            padding: 40px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-bottom: 20px;
+        }
+
+        .upload-area:hover {
+            background: #f8f9ff;
+            border-color: #764ba2;
+        }
+
+        .upload-area.dragover {
+            background: #f0f0ff;
+            border-color: #764ba2;
+        }
+
+        .upload-icon {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .file-input {
+            display: none;
+        }
+
+        .settings {
+            margin-bottom: 20px;
+        }
+
+        .setting-group {
+            margin-bottom: 15px;
+        }
+
+        .setting-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .setting-group input,
+        .setting-group select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        .setting-group input:focus,
+        .setting-group select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-bottom: 10px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .status-box {
+            background: #f8f9ff;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        .status-box.show {
+            display: block;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .status-pending {
+            background: #ffd93d;
+            color: #7a5c00;
+        }
+
+        .status-processing {
+            background: #6bcf7f;
+            color: #1a5a28;
+        }
+
+        .status-finished {
+            background: #4caf50;
+            color: white;
+        }
+
+        .status-failed {
+            background: #f44336;
+            color: white;
+        }
+
+        .progress {
+            margin-top: 10px;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .job-info {
+            font-size: 12px;
+            color: #999;
+            margin-top: 10px;
+            word-break: break-all;
+        }
+
+        .error {
+            background: #ffebee;
+            border: 2px solid #f44336;
+            color: #c62828;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        .error.show {
+            display: block;
+        }
+
+        .selected-file {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: none;
+        }
+
+        .selected-file.show {
+            display: block;
+        }
+
+        .selected-file strong {
+            color: #2e7d32;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧱 3D to LEGO Converter</h1>
+        <p class="subtitle">Upload a 3D model and convert it to buildable LEGO instructions</p>
+
+        <div class="upload-area" id="uploadArea">
+            <div class="upload-icon">📦</div>
+            <p><strong>Click to upload</strong> or drag and drop</p>
+            <p style="color: #999; font-size: 12px; margin-top: 5px;">GLB, GLTF, or OBJ files</p>
+        </div>
+
+        <input type="file" id="fileInput" class="file-input" accept=".glb,.gltf,.obj">
+
+        <div class="selected-file" id="selectedFile">
+            <strong>Selected:</strong> <span id="fileName"></span>
+        </div>
+
+        <div class="settings">
+            <div class="setting-group">
+                <label for="studs">Size (studs)</label>
+                <input type="number" id="studs" value="64" min="16" max="200">
+            </div>
+
+            <div class="setting-group">
+                <label for="catalog">Catalog</label>
+                <select id="catalog">
+                    <option value="popup">Popup (Recommended)</option>
+                    <option value="basic_standard">Basic Standard</option>
+                    <option value="basic_1x1">Basic 1x1</option>
+                    <option value="basic_2x2">Basic 2x2</option>
+                    <option value="multipass_with_slopes">Multipass with Slopes</option>
+                </select>
+            </div>
+
+            <div class="setting-group">
+                <label for="rotateX">Rotate X (degrees)</label>
+                <input type="number" id="rotateX" value="0" min="-180" max="180">
+            </div>
+        </div>
+
+        <button class="btn btn-primary" id="convertBtn" disabled>
+            Convert to LEGO
+        </button>
+
+        <div class="status-box" id="statusBox">
+            <span class="status-badge" id="statusBadge">Pending</span>
+            <div class="progress" id="progressText"></div>
+            <div class="job-info">Job ID: <span id="jobId"></span></div>
+        </div>
+
+        <div class="error" id="errorBox"></div>
+    </div>
+
+    <script>
+        const API_URL = 'http://localhost:8000';
+
+        const uploadArea = document.getElementById('uploadArea');
+        const fileInput = document.getElementById('fileInput');
+        const convertBtn = document.getElementById('convertBtn');
+        const statusBox = document.getElementById('statusBox');
+        const errorBox = document.getElementById('errorBox');
+        const selectedFile = document.getElementById('selectedFile');
+        const fileName = document.getElementById('fileName');
+
+        let currentFile = null;
+        let currentJobId = null;
+        let pollInterval = null;
+
+        // Upload area click
+        uploadArea.addEventListener('click', () => {
+            fileInput.click();
+        });
+
+        // File selection
+        fileInput.addEventListener('change', (e) => {
+            handleFile(e.target.files[0]);
+        });
+
+        // Drag and drop
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('dragover');
+        });
+
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            handleFile(e.dataTransfer.files[0]);
+        });
+
+        function handleFile(file) {
+            if (!file) return;
+
+            const validExtensions = ['.glb', '.gltf', '.obj'];
+            const fileExt = '.' + file.name.split('.').pop().toLowerCase();
+
+            if (!validExtensions.includes(fileExt)) {
+                showError('Invalid file type. Please upload a GLB, GLTF, or OBJ file.');
+                return;
+            }
+
+            currentFile = file;
+            fileName.textContent = file.name;
+            selectedFile.classList.add('show');
+            convertBtn.disabled = false;
+            hideError();
+        }
+
+        // Convert button
+        convertBtn.addEventListener('click', async () => {
+            if (!currentFile) return;
+
+            convertBtn.disabled = true;
+            convertBtn.textContent = 'Uploading...';
+            hideError();
+
+            try {
+                const formData = new FormData();
+                formData.append('file', currentFile);
+                formData.append('studs', document.getElementById('studs').value);
+                formData.append('catalog', document.getElementById('catalog').value);
+                formData.append('rotate_x', document.getElementById('rotateX').value);
+
+                const response = await fetch(`${API_URL}/jobs`, {
+                    method: 'POST',
+                    body: formData
+                });
+
+                if (!response.ok) {
+                    const error = await response.json();
+                    throw new Error(error.detail || 'Upload failed');
+                }
+
+                const job = await response.json();
+                currentJobId = job.job_id;
+
+                // Show status box
+                statusBox.classList.add('show');
+                document.getElementById('jobId').textContent = job.job_id;
+                updateStatus(job.status, 'Job created, waiting to start...');
+
+                // Start polling
+                startPolling();
+
+            } catch (error) {
+                showError(error.message);
+                convertBtn.disabled = false;
+                convertBtn.textContent = 'Convert to LEGO';
+            }
+        });
+
+        function startPolling() {
+            pollInterval = setInterval(async () => {
+                try {
+                    const response = await fetch(`${API_URL}/jobs/${currentJobId}`);
+                    const job = await response.json();
+
+                    updateStatus(job.status, job.progress || '');
+
+                    if (job.status === 'finished') {
+                        stopPolling();
+                        downloadResult();
+                    } else if (job.status === 'failed') {
+                        stopPolling();
+                        showError(`Job failed: ${job.error}`);
+                        convertBtn.disabled = false;
+                        convertBtn.textContent = 'Convert to LEGO';
+                    }
+                } catch (error) {
+                    stopPolling();
+                    showError(`Error checking status: ${error.message}`);
+                }
+            }, 2000);
+        }
+
+        function stopPolling() {
+            if (pollInterval) {
+                clearInterval(pollInterval);
+                pollInterval = null;
+            }
+        }
+
+        function updateStatus(status, progress) {
+            const statusBadge = document.getElementById('statusBadge');
+            const progressText = document.getElementById('progressText');
+
+            statusBadge.className = 'status-badge status-' + status;
+            statusBadge.textContent = status.charAt(0).toUpperCase() + status.slice(1);
+            progressText.textContent = progress;
+        }
+
+        async function downloadResult() {
+            convertBtn.textContent = 'Downloading...';
+
+            try {
+                const response = await fetch(`${API_URL}/jobs/${currentJobId}/result`);
+                const blob = await response.blob();
+
+                // Create download link
+                const url = window.URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'model.ldr';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                window.URL.revokeObjectURL(url);
+
+                convertBtn.textContent = '✓ Download Complete!';
+                setTimeout(() => {
+                    convertBtn.textContent = 'Convert to LEGO';
+                    convertBtn.disabled = false;
+                    statusBox.classList.remove('show');
+                }, 3000);
+
+            } catch (error) {
+                showError(`Download failed: ${error.message}`);
+                convertBtn.disabled = false;
+                convertBtn.textContent = 'Convert to LEGO';
+            }
+        }
+
+        function showError(message) {
+            errorBox.textContent = message;
+            errorBox.classList.add('show');
+        }
+
+        function hideError() {
+            errorBox.classList.remove('show');
+        }
+    </script>
+</body>
+</html>
+

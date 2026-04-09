@@ -1,0 +1,30 @@
+# Rubric Configuration File
+# Generated from preset: balanced
+
+# Input/Output
+output: output/
+format: both  # ldraw, bricklink, or both
+
+# Resolution
+studs: 48
+max_studs: 200
+
+# Packing
+packer: multipass
+enable_slopes: True
+enable_hollowing: False
+
+# Color
+color_method: perceptual
+# colors:  # Restrict to specific colors
+#   - Red
+#   - Blue
+#   - White
+#   - Black
+
+# Build Policy
+build_policy: balanced
+
+# Advanced
+# voxelizer: auto
+# max_voxels: 1000000

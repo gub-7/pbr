@@ -1,0 +1,37 @@
+# Ignore data directory contents
+api/data/uploads/*
+api/data/outputs/*
+
+# Keep directory structure
+!api/data/uploads/.gitkeep
+!api/data/outputs/.gitkeep
+
+# Ignore SQLite database
+api/jobs.db
+api/*.db
+
+# Ignore test outputs
+test_output.ldr
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+

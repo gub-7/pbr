@@ -1,0 +1,19 @@
+{
+  "input_mesh": "cube.glb",
+  "rotation_degrees_xyz": [
+    0.0,
+    0.0,
+    45.0
+  ],
+  "rotation_order": "X->Y->Z",
+  "target_studs": 16,
+  "catalog": "basic_1x1.json",
+  "voxelizer_backend": "sdf",
+  "grid_dimensions": {
+    "studs": [
+      16,
+      16
+    ],
+    "plates": 29
+  }
+}

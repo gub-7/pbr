@@ -1,0 +1,28 @@
+Part ID,Type,LDraw ID,Color Code,Color Name,Count,Unit Cost,Total Cost
+brick_1x1x1,brick,3005,0,Black,646,1.00,646.00
+brick_1x1x1,brick,3005,19,Sand Yellow,1181,1.00,1181.00
+brick_1x1x1,brick,3005,70,Reddish Brown,152,1.00,152.00
+brick_1x1x1,brick,3005,72,Dark Stone Grey,1404,1.00,1404.00
+brick_1x1x1,brick,3005,92,Nougat,3,1.00,3.00
+brick_1x4x1,brick,3010,0,Black,1521,2.80,4258.80
+brick_1x4x1,brick,3010,19,Sand Yellow,1372,2.80,3841.60
+brick_1x4x1,brick,3010,70,Reddish Brown,273,2.80,764.40
+brick_1x4x1,brick,3010,72,Dark Stone Grey,3201,2.80,8962.80
+brick_1x4x1,brick,3010,92,Nougat,1,2.80,2.80
+brick_2x2x1,brick,3003,0,Black,3633,2.50,9082.50
+brick_2x2x1,brick,3003,19,Sand Yellow,4552,2.50,11380.00
+brick_2x2x1,brick,3003,70,Reddish Brown,913,2.50,2282.50
+brick_2x2x1,brick,3003,72,Dark Stone Grey,13545,2.50,33862.50
+brick_2x2x1,brick,3003,92,Nougat,2,2.50,5.00
+plate_2x2x1,plate,3022,0,Black,5,1.00,5.00
+plate_2x2x1,plate,3022,19,Sand Yellow,29,1.00,29.00
+plate_2x2x1,plate,3022,70,Reddish Brown,2,1.00,2.00
+plate_2x2x1,plate,3022,72,Dark Stone Grey,16,1.00,16.00
+plate_2x4x1,plate,3020,0,Black,63,1.50,94.50
+plate_2x4x1,plate,3020,19,Sand Yellow,218,1.50,327.00
+plate_2x4x1,plate,3020,70,Reddish Brown,6,1.50,9.00
+plate_2x4x1,plate,3020,72,Dark Stone Grey,78,1.50,117.00
+
+TOTAL,,,,,32816,,78428.40
+Unique parts,5
+Unique colors,5

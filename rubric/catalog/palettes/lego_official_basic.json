@@ -1,0 +1,447 @@
+{
+  "name": "lego_official_basic",
+  "description": "Official LEGO basic color palette with correct BrickLink-to-LDraw mappings. 44 unique colors covering standard System parts.",
+  "version": "2.0",
+  "colors": [
+    {
+      "id": 1,
+      "name": "White",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "ldraw_code": 15
+    },
+    {
+      "id": 11,
+      "name": "Black",
+      "rgb": [
+        33,
+        33,
+        33
+      ],
+      "ldraw_code": 0
+    },
+    {
+      "id": 86,
+      "name": "Light Bluish Gray",
+      "rgb": [
+        160,
+        165,
+        169
+      ],
+      "ldraw_code": 71
+    },
+    {
+      "id": 85,
+      "name": "Dark Bluish Gray",
+      "rgb": [
+        108,
+        110,
+        104
+      ],
+      "ldraw_code": 72
+    },
+    {
+      "id": 9,
+      "name": "Light Gray",
+      "rgb": [
+        155,
+        161,
+        157
+      ],
+      "ldraw_code": 7
+    },
+    {
+      "id": 10,
+      "name": "Dark Gray",
+      "rgb": [
+        109,
+        110,
+        108
+      ],
+      "ldraw_code": 8
+    },
+    {
+      "id": 99,
+      "name": "Very Light Bluish Gray",
+      "rgb": [
+        229,
+        228,
+        222
+      ],
+      "ldraw_code": 151
+    },
+    {
+      "id": 2,
+      "name": "Tan",
+      "rgb": [
+        228,
+        205,
+        158
+      ],
+      "ldraw_code": 19
+    },
+    {
+      "id": 69,
+      "name": "Dark Tan",
+      "rgb": [
+        149,
+        138,
+        115
+      ],
+      "ldraw_code": 28
+    },
+    {
+      "id": 28,
+      "name": "Nougat",
+      "rgb": [
+        204,
+        142,
+        104
+      ],
+      "ldraw_code": 92
+    },
+    {
+      "id": 90,
+      "name": "Light Nougat",
+      "rgb": [
+        245,
+        193,
+        137
+      ],
+      "ldraw_code": 78
+    },
+    {
+      "id": 150,
+      "name": "Medium Nougat",
+      "rgb": [
+        170,
+        125,
+        85
+      ],
+      "ldraw_code": 84
+    },
+    {
+      "id": 88,
+      "name": "Reddish Brown",
+      "rgb": [
+        105,
+        64,
+        39
+      ],
+      "ldraw_code": 70
+    },
+    {
+      "id": 8,
+      "name": "Brown",
+      "rgb": [
+        88,
+        57,
+        39
+      ],
+      "ldraw_code": 6
+    },
+    {
+      "id": 5,
+      "name": "Red",
+      "rgb": [
+        196,
+        40,
+        27
+      ],
+      "ldraw_code": 4
+    },
+    {
+      "id": 59,
+      "name": "Dark Red",
+      "rgb": [
+        154,
+        0,
+        0
+      ],
+      "ldraw_code": 320
+    },
+    {
+      "id": 7,
+      "name": "Blue",
+      "rgb": [
+        13,
+        105,
+        171
+      ],
+      "ldraw_code": 1
+    },
+    {
+      "id": 63,
+      "name": "Dark Blue",
+      "rgb": [
+        32,
+        58,
+        86
+      ],
+      "ldraw_code": 272
+    },
+    {
+      "id": 42,
+      "name": "Medium Blue",
+      "rgb": [
+        71,
+        140,
+        198
+      ],
+      "ldraw_code": 73
+    },
+    {
+      "id": 62,
+      "name": "Light Blue",
+      "rgb": [
+        180,
+        210,
+        227
+      ],
+      "ldraw_code": 9
+    },
+    {
+      "id": 3,
+      "name": "Yellow",
+      "rgb": [
+        245,
+        205,
+        47
+      ],
+      "ldraw_code": 14
+    },
+    {
+      "id": 33,
+      "name": "Light Yellow",
+      "rgb": [
+        255,
+        240,
+        169
+      ],
+      "ldraw_code": 18
+    },
+    {
+      "id": 103,
+      "name": "Bright Light Yellow",
+      "rgb": [
+        253,
+        234,
+        140
+      ],
+      "ldraw_code": 226
+    },
+    {
+      "id": 6,
+      "name": "Green",
+      "rgb": [
+        0,
+        133,
+        43
+      ],
+      "ldraw_code": 2
+    },
+    {
+      "id": 80,
+      "name": "Dark Green",
+      "rgb": [
+        39,
+        70,
+        44
+      ],
+      "ldraw_code": 288
+    },
+    {
+      "id": 36,
+      "name": "Bright Green",
+      "rgb": [
+        75,
+        159,
+        74
+      ],
+      "ldraw_code": 10
+    },
+    {
+      "id": 34,
+      "name": "Lime",
+      "rgb": [
+        187,
+        233,
+        11
+      ],
+      "ldraw_code": 27
+    },
+    {
+      "id": 4,
+      "name": "Orange",
+      "rgb": [
+        218,
+        133,
+        64
+      ],
+      "ldraw_code": 25
+    },
+    {
+      "id": 68,
+      "name": "Dark Orange",
+      "rgb": [
+        168,
+        95,
+        30
+      ],
+      "ldraw_code": 484
+    },
+    {
+      "id": 110,
+      "name": "Bright Light Orange",
+      "rgb": [
+        245,
+        169,
+        62
+      ],
+      "ldraw_code": 191
+    },
+    {
+      "id": 24,
+      "name": "Purple",
+      "rgb": [
+        129,
+        0,
+        123
+      ],
+      "ldraw_code": 22
+    },
+    {
+      "id": 89,
+      "name": "Dark Purple",
+      "rgb": [
+        52,
+        43,
+        117
+      ],
+      "ldraw_code": 85
+    },
+    {
+      "id": 93,
+      "name": "Light Purple",
+      "rgb": [
+        229,
+        167,
+        209
+      ],
+      "ldraw_code": 69
+    },
+    {
+      "id": 23,
+      "name": "Pink",
+      "rgb": [
+        254,
+        186,
+        189
+      ],
+      "ldraw_code": 13
+    },
+    {
+      "id": 47,
+      "name": "Dark Pink",
+      "rgb": [
+        228,
+        101,
+        155
+      ],
+      "ldraw_code": 5
+    },
+    {
+      "id": 71,
+      "name": "Magenta",
+      "rgb": [
+        144,
+        31,
+        118
+      ],
+      "ldraw_code": 26
+    },
+    {
+      "id": 39,
+      "name": "Dark Turquoise",
+      "rgb": [
+        0,
+        138,
+        128
+      ],
+      "ldraw_code": 3
+    },
+    {
+      "id": 48,
+      "name": "Sand Green",
+      "rgb": [
+        120,
+        144,
+        129
+      ],
+      "ldraw_code": 378
+    },
+    {
+      "id": 55,
+      "name": "Sand Blue",
+      "rgb": [
+        95,
+        117,
+        140
+      ],
+      "ldraw_code": 379
+    },
+    {
+      "id": 25,
+      "name": "Salmon",
+      "rgb": [
+        249,
+        183,
+        165
+      ],
+      "ldraw_code": 12
+    },
+    {
+      "id": 58,
+      "name": "Sand Red",
+      "rgb": [
+        146,
+        94,
+        79
+      ],
+      "ldraw_code": 335
+    },
+    {
+      "id": 73,
+      "name": "Medium Violet",
+      "rgb": [
+        104,
+        92,
+        177
+      ],
+      "ldraw_code": 112
+    },
+    {
+      "id": 43,
+      "name": "Violet",
+      "rgb": [
+        67,
+        47,
+        157
+      ],
+      "ldraw_code": 110
+    },
+    {
+      "id": 41,
+      "name": "Aqua",
+      "rgb": [
+        166,
+        209,
+        176
+      ],
+      "ldraw_code": 118
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "units": {
+    "stud_pitch_mm": 8.0,
+    "plate_height_mm": 3.2
+  },
+  "colors": {
+    "palette": "lego_official_basic",
+    "allow_custom_rgb": false,
+    "supported_color_names": [
+      "White",
+      "Black",
+      "Red",
+      "Green",
+      "Blue",
+      "Light Bluish Gray",
+      "Light Nougat",
+      "Medium Nougat",
+      "Reddish Brown"
+    ]
+  },
+  "parts": [
+    {
+      "id": "brick_1x1x1",
+      "type": "brick",
+      "size_studs": [1, 1],
+      "height_plates": 3,
+      "rotations": [0],
+      "cost": 1.0,
+      "ldraw_id": "3005",
+      "ldraw_rot0_rotation_deg": 0
+    },
+    {
+      "id": "brick_1x2x2",
+      "type": "brick",
+      "size_studs": [2, 1],
+      "height_plates": 6,
+      "rotations": [0],
+      "cost": 2.0,
+      "ldraw_id": "3245c",
+      "ldraw_rot0_rotation_deg": 0
+    },
+    {
+      "id": "brick_1x4x1",
+      "type": "brick",
+      "size_studs": [1, 4],
+      "height_plates": 3,
+      "rotations": [0, 90],
+      "cost": 2.8,
+      "ldraw_id": "3010",
+      "ldraw_rot0_rotation_deg": 90
+    },
+    {
+      "id": "plate_1x1x1",
+      "type": "plate",
+      "size_studs": [1, 1],
+      "height_plates": 1,
+      "rotations": [0],
+      "cost": 0.5,
+      "ldraw_id": "3024",
+      "ldraw_rot0_rotation_deg": 0
+    },
+    {
+      "id": "plate_2x2x1",
+      "type": "plate",
+      "size_studs": [2, 2],
+      "height_plates": 1,
+      "rotations": [0],
+      "cost": 1.0,
+      "ldraw_id": "3022",
+      "ldraw_rot0_rotation_deg": 0
+    },
+    {
+      "id": "plate_2x4x1",
+      "type": "plate",
+      "size_studs": [2, 4],
+      "height_plates": 1,
+      "rotations": [0, 90],
+      "cost": 1.5,
+      "ldraw_id": "3020",
+      "ldraw_rot0_rotation_deg": 90
+    },
+    {
+      "id": "plate_2x6x1",
+      "type": "plate",
+      "size_studs": [2, 6],
+      "height_plates": 1,
+      "rotations": [0, 90],
+      "cost": 2.0,
+      "ldraw_id": "3795",
+      "ldraw_rot0_rotation_deg": 90
+    },
+    {
+      "id": "plate_3x3x1",
+      "type": "plate",
+      "size_studs": [3, 3],
+      "height_plates": 1,
+      "rotations": [0],
+      "cost": 2.5,
+      "ldraw_id": "11212",
+      "ldraw_rot0_rotation_deg": 0
+    },
+    {
+      "id": "slope_45_2x1",
+      "type": "slope",
+      "size_studs": [2, 1],
+      "height_plates": 3,
+      "rotations": [0, 90, 180, 270],
+      "cost": 2.0,
+      "ldraw_id": "3040",
+      "ldraw_rot0_rotation_deg": 0,
+      "slope_angle": 45.0,
+      "slope_direction": "front",
+      "stud_pattern": [[true], [true]]
+    }
+  ],
+  "quantities": {
+    "plate_1x1x1:71": 0,
+    "plate_1x1x1:6": 0,
+    "plate_1x1x1:78": 0,
+    "plate_1x1x1:4": 0,
+    "plate_1x1x1:2": 0,
+    "plate_1x1x1:1": 0,
+    "brick_1x1x1:71": 0,
+    "brick_1x1x1:4": 0,
+    "brick_1x1x1:0": 0,
+    "brick_1x1x1:2": 0,
+    "brick_1x4x1:71": 0,
+    "brick_1x4x1:0": 0,
+    "brick_1x4x1:2": 0,
+    "plate_2x2x1:90": 0,
+    "plate_2x4x1:15": 0,
+    "slope_45_2x1:90": 0,
+    "brick_1x2x3:15": 100,
+    "brick_1x2x3:0": 100,
+    "brick_1x2x3:4": 100,
+    "brick_1x2x3:2": 100,
+    "brick_1x2x3:1": 100,
+    "brick_1x2x3:71": 100,
+    "brick_1x2x3:90": 100,
+    "brick_1x2x3:78": 100,
+    "brick_1x2x3:70": 100,
+    "plate_2x6x1:15": 50,
+    "plate_2x6x1:0": 50,
+    "plate_2x6x1:4": 50,
+    "plate_2x6x1:2": 50,
+    "plate_2x6x1:1": 50,
+    "plate_2x6x1:71": 50,
+    "plate_2x6x1:90": 50,
+    "plate_2x6x1:78": 50,
+    "plate_2x6x1:70": 50,
+    "plate_3x3x1:15": 50
+  }
+}
+

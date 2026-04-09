@@ -1,0 +1,23 @@
+Part ID,Type,LDraw ID,Color Code,Color Name,Count,Unit Cost,Total Cost
+brick_1x1x1,brick,3005,0,Black,92,1.00,92.00
+brick_1x1x1,brick,3005,1,Blue,6,1.00,6.00
+brick_1x1x1,brick,3005,70,Reddish Brown,520,1.00,520.00
+brick_1x1x1,brick,3005,84,Medium Nougat,24,1.00,24.00
+brick_1x4x1,brick,3010,0,Black,48,2.80,134.40
+brick_1x4x1,brick,3010,70,Reddish Brown,242,2.80,677.60
+brick_1x4x1,brick,3010,84,Medium Nougat,5,2.80,14.00
+plate_1x1x1,plate,3024,0,Black,124,0.50,62.00
+plate_1x1x1,plate,3024,1,Blue,2,0.50,1.00
+plate_1x1x1,plate,3024,70,Reddish Brown,439,0.50,219.50
+plate_1x1x1,plate,3024,84,Medium Nougat,75,0.50,37.50
+plate_2x2x1,plate,3022,0,Black,45,1.00,45.00
+plate_2x2x1,plate,3022,1,Blue,1,1.00,1.00
+plate_2x2x1,plate,3022,70,Reddish Brown,260,1.00,260.00
+plate_2x2x1,plate,3022,84,Medium Nougat,17,1.00,17.00
+plate_2x4x1,plate,3020,0,Black,13,1.50,19.50
+plate_2x4x1,plate,3020,70,Reddish Brown,50,1.50,75.00
+plate_2x4x1,plate,3020,84,Medium Nougat,10,1.50,15.00
+
+TOTAL,,,,,1973,,2220.50
+Unique parts,5
+Unique colors,4

@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: rubric
+Version: 1.0.0
+Summary: 3D mesh to buildable LEGO model converter
+Requires-Python: >=3.10
+Requires-Dist: numpy<2.0,>=1.24
+Requires-Dist: trimesh>=4.0
+Requires-Dist: rtree>=1.0
+Requires-Dist: scipy>=1.11
+Requires-Dist: Pillow>=10.0
+Requires-Dist: networkx>=3.0
+Requires-Dist: matplotlib>=3.7
+Requires-Dist: xxhash>=3.0
+Requires-Dist: fpdf2>=2.7
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: pytest-timeout>=2.0; extra == "dev"

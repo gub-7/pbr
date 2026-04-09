@@ -1,0 +1,65 @@
+{
+  "n_studs": 16,
+  "grid_dims": [
+    16,
+    16,
+    40
+  ],
+  "n_occupied": 917,
+  "n_parts": 307,
+  "elapsed_s": 15.319,
+  "passes_features": false,
+  "metrics": {
+    "mean_color_error": 62.3651,
+    "mean_shape_error": 0.951,
+    "mean_feature_coverage": 0.965,
+    "mean_feature_thin_fail": 0.5255,
+    "mean_feature_score": 0.4622,
+    "all_features_pass": false,
+    "n_views": 6,
+    "per_view": {
+      "neg_x": {
+        "color_error": 69.7707,
+        "shape_error": 0.9492,
+        "feature_coverage": 0.9432,
+        "feature_thin_fail": 0.6193,
+        "feature_passes": false
+      },
+      "neg_y": {
+        "color_error": 64.5828,
+        "shape_error": 0.9421,
+        "feature_coverage": 0.9458,
+        "feature_thin_fail": 0.5422,
+        "feature_passes": false
+      },
+      "neg_z": {
+        "color_error": 40.7314,
+        "shape_error": 0.9616,
+        "feature_coverage": 1.0,
+        "feature_thin_fail": 0.381,
+        "feature_passes": false
+      },
+      "pos_x": {
+        "color_error": 58.8489,
+        "shape_error": 0.9492,
+        "feature_coverage": 0.9483,
+        "feature_thin_fail": 0.6322,
+        "feature_passes": false
+      },
+      "pos_y": {
+        "color_error": 69.3625,
+        "shape_error": 0.9421,
+        "feature_coverage": 0.9527,
+        "feature_thin_fail": 0.5976,
+        "feature_passes": false
+      },
+      "pos_z": {
+        "color_error": 70.8943,
+        "shape_error": 0.9616,
+        "feature_coverage": 1.0,
+        "feature_thin_fail": 0.381,
+        "feature_passes": false
+      }
+    }
+  }
+}

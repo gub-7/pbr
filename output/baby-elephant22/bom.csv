@@ -1,0 +1,21 @@
+Part ID,Type,LDraw ID,Color Code,Color Name,Count,Unit Cost,Total Cost
+brick_1x1x1,brick,3005,0,Black,32,1.00,32.00
+brick_1x1x1,brick,3005,72,Dark Stone Grey,24,1.00,24.00
+brick_1x2x1,brick,3004,0,Black,865,1.50,1297.50
+brick_1x2x1,brick,3004,19,Sand Yellow,421,1.50,631.50
+brick_1x2x1,brick,3004,70,Reddish Brown,76,1.50,114.00
+brick_1x2x1,brick,3004,72,Dark Stone Grey,2879,1.50,4318.50
+brick_2x2x1,brick,3003,0,Black,43,2.50,107.50
+brick_2x2x1,brick,3003,72,Dark Stone Grey,31,2.50,77.50
+brick_2x4x1,brick,3001,0,Black,7488,4.00,29952.00
+brick_2x4x1,brick,3001,19,Sand Yellow,7988,4.00,31952.00
+brick_2x4x1,brick,3001,70,Reddish Brown,1702,4.00,6808.00
+brick_2x4x1,brick,3001,71,Light Stone Grey,2,4.00,8.00
+brick_2x4x1,brick,3001,72,Dark Stone Grey,22526,4.00,90104.00
+brick_2x4x1,brick,3001,92,Nougat,3,4.00,12.00
+plate_1x1x1,plate,3024,0,Black,5,0.40,2.00
+plate_1x1x1,plate,3024,72,Dark Stone Grey,5,0.40,2.00
+
+TOTAL,,,,,44090,,165442.50
+Unique parts,5
+Unique colors,6

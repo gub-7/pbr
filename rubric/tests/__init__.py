@@ -1,0 +1,2 @@
+"""Rubric test suite."""
+

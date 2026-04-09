@@ -1,0 +1,19 @@
+{
+  "input_mesh": "BabyElephant_GLB.glb",
+  "rotation_degrees_xyz": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation_order": "X->Y->Z",
+  "target_studs": 32,
+  "catalog": "basic_1x1.json",
+  "voxelizer_backend": "floodfill",
+  "grid_dimensions": {
+    "studs": [
+      21,
+      29
+    ],
+    "plates": 80
+  }
+}

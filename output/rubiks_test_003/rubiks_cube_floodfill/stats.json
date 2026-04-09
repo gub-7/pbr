@@ -1,0 +1,41 @@
+{
+  "grid_dims": [
+    32,
+    32,
+    80
+  ],
+  "n_occupied": 56672,
+  "n_total": 81920,
+  "occupancy_pct": 69.18,
+  "n_connected_components": 1,
+  "n_supported": 56672,
+  "n_unsupported": 0,
+  "support_pct": 100.0,
+  "symmetry_x": 1.0,
+  "symmetry_y": 1.0,
+  "extra": {
+    "original_center": [
+      0.001674890335088719,
+      -0.03458220011253488,
+      -0.008668439035531605
+    ],
+    "original_extents": [
+      120.0000035709564,
+      120.00004529420158,
+      119.97786864356043
+    ],
+    "scale_factor": 2.133332528103387,
+    "scaled_extents_mm": [
+      255.99991099044388,
+      256.0,
+      255.95268982982284
+    ],
+    "grid_dims_studs": [
+      32,
+      32
+    ],
+    "grid_dim_plates": 80,
+    "stud_pitch_mm": 8.0,
+    "plate_height_mm": 3.2
+  }
+}

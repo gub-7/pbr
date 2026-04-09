@@ -1,0 +1,31 @@
+Part ID,Type,LDraw ID,Color Code,Color Name,Count,Unit Cost,Total Cost
+brick_1x1x1,brick,3005,0,Black,530,1.00,530.00
+brick_1x1x1,brick,3005,1,Blue,193,1.00,193.00
+brick_1x1x1,brick,3005,191,Flame Yellowish Orange,12,1.00,12.00
+brick_1x4x1,brick,3010,0,Black,12766,3.00,38298.00
+brick_1x4x1,brick,3010,1,Blue,290,3.00,870.00
+brick_1x4x1,brick,3010,14,Yellow,6820,3.00,20460.00
+brick_1x4x1,brick,3010,72,Dark Stone Grey,6458,3.00,19374.00
+brick_1x4x1,brick,3010,191,Flame Yellowish Orange,1411,3.00,4233.00
+brick_2x4x1,brick,3001,0,Black,5639,5.00,28195.00
+brick_2x4x1,brick,3001,1,Blue,352,5.00,1760.00
+brick_2x4x1,brick,3001,14,Yellow,6369,5.00,31845.00
+brick_2x4x1,brick,3001,191,Flame Yellowish Orange,740,5.00,3700.00
+plate_1x1x1,plate,3024,0,Black,419,0.40,167.60
+plate_1x1x1,plate,3024,191,Flame Yellowish Orange,683,0.40,273.20
+plate_2x2x1,plate,3022,0,Black,402,1.00,402.00
+plate_2x2x1,plate,3022,1,Blue,126,1.00,126.00
+plate_2x2x1,plate,3022,191,Flame Yellowish Orange,683,1.00,683.00
+plate_4x4x1,plate,3031,0,Black,5,3.00,15.00
+plate_4x4x1,plate,3031,191,Flame Yellowish Orange,19,3.00,57.00
+plate_4x8x1,plate,3035,0,Black,450292,5.00,2251460.00
+plate_4x8x1,plate,3035,1,Blue,22182,5.00,110910.00
+plate_4x8x1,plate,3035,2,Green,30281,5.00,151405.00
+plate_4x8x1,plate,3035,4,Red,26370,5.00,131850.00
+plate_4x8x1,plate,3035,14,Yellow,15373,5.00,76865.00
+plate_4x8x1,plate,3035,72,Dark Stone Grey,31554,5.00,157770.00
+plate_4x8x1,plate,3035,191,Flame Yellowish Orange,26664,5.00,133320.00
+
+TOTAL,,,,,646633,,3164773.80
+Unique parts,7
+Unique colors,7

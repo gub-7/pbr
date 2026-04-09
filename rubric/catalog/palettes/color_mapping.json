@@ -1,0 +1,720 @@
+{
+  "description": "BrickLink color ID to LDraw color code mapping. Source: BrickOwl cross-reference table.",
+  "mapping": [
+    {
+      "bricklink_id": 1,
+      "ldraw_id": 15,
+      "name": "White"
+    },
+    {
+      "bricklink_id": 2,
+      "ldraw_id": 19,
+      "name": "Tan"
+    },
+    {
+      "bricklink_id": 3,
+      "ldraw_id": 14,
+      "name": "Yellow"
+    },
+    {
+      "bricklink_id": 4,
+      "ldraw_id": 25,
+      "name": "Orange"
+    },
+    {
+      "bricklink_id": 5,
+      "ldraw_id": 4,
+      "name": "Red"
+    },
+    {
+      "bricklink_id": 6,
+      "ldraw_id": 2,
+      "name": "Green"
+    },
+    {
+      "bricklink_id": 7,
+      "ldraw_id": 1,
+      "name": "Blue"
+    },
+    {
+      "bricklink_id": 8,
+      "ldraw_id": 6,
+      "name": "Brown"
+    },
+    {
+      "bricklink_id": 9,
+      "ldraw_id": 7,
+      "name": "Light Gray"
+    },
+    {
+      "bricklink_id": 10,
+      "ldraw_id": 8,
+      "name": "Dark Gray"
+    },
+    {
+      "bricklink_id": 11,
+      "ldraw_id": 0,
+      "name": "Black"
+    },
+    {
+      "bricklink_id": 12,
+      "ldraw_id": 47,
+      "name": "Trans-Clear"
+    },
+    {
+      "bricklink_id": 13,
+      "ldraw_id": 40,
+      "name": "Trans-Brown"
+    },
+    {
+      "bricklink_id": 14,
+      "ldraw_id": 33,
+      "name": "Trans-Dark Blue"
+    },
+    {
+      "bricklink_id": 15,
+      "ldraw_id": 41,
+      "name": "Trans-Light Blue"
+    },
+    {
+      "bricklink_id": 16,
+      "ldraw_id": 42,
+      "name": "Trans-Neon Green"
+    },
+    {
+      "bricklink_id": 17,
+      "ldraw_id": 36,
+      "name": "Trans-Red"
+    },
+    {
+      "bricklink_id": 18,
+      "ldraw_id": 57,
+      "name": "Trans-Neon Orange"
+    },
+    {
+      "bricklink_id": 19,
+      "ldraw_id": 46,
+      "name": "Trans-Yellow"
+    },
+    {
+      "bricklink_id": 20,
+      "ldraw_id": 34,
+      "name": "Trans-Green"
+    },
+    {
+      "bricklink_id": 21,
+      "ldraw_id": 334,
+      "name": "Chrome Gold"
+    },
+    {
+      "bricklink_id": 22,
+      "ldraw_id": 383,
+      "name": "Chrome Silver"
+    },
+    {
+      "bricklink_id": 23,
+      "ldraw_id": 13,
+      "name": "Pink"
+    },
+    {
+      "bricklink_id": 24,
+      "ldraw_id": 22,
+      "name": "Purple"
+    },
+    {
+      "bricklink_id": 25,
+      "ldraw_id": 12,
+      "name": "Salmon"
+    },
+    {
+      "bricklink_id": 26,
+      "ldraw_id": 100,
+      "name": "Light Salmon"
+    },
+    {
+      "bricklink_id": 27,
+      "ldraw_id": 216,
+      "name": "Rust"
+    },
+    {
+      "bricklink_id": 28,
+      "ldraw_id": 92,
+      "name": "Nougat"
+    },
+    {
+      "bricklink_id": 31,
+      "ldraw_id": 31,
+      "name": "Lavender"
+    },
+    {
+      "bricklink_id": 32,
+      "ldraw_id": 125,
+      "name": "Light Orange"
+    },
+    {
+      "bricklink_id": 33,
+      "ldraw_id": 18,
+      "name": "Light Yellow"
+    },
+    {
+      "bricklink_id": 34,
+      "ldraw_id": 27,
+      "name": "Lime"
+    },
+    {
+      "bricklink_id": 35,
+      "ldraw_id": 120,
+      "name": "Light Lime"
+    },
+    {
+      "bricklink_id": 36,
+      "ldraw_id": 10,
+      "name": "Bright Green"
+    },
+    {
+      "bricklink_id": 37,
+      "ldraw_id": 74,
+      "name": "Medium Green"
+    },
+    {
+      "bricklink_id": 38,
+      "ldraw_id": 17,
+      "name": "Light Green"
+    },
+    {
+      "bricklink_id": 39,
+      "ldraw_id": 3,
+      "name": "Dark Turquoise"
+    },
+    {
+      "bricklink_id": 40,
+      "ldraw_id": 11,
+      "name": "Light Turquoise"
+    },
+    {
+      "bricklink_id": 41,
+      "ldraw_id": 118,
+      "name": "Aqua"
+    },
+    {
+      "bricklink_id": 42,
+      "ldraw_id": 73,
+      "name": "Medium Blue"
+    },
+    {
+      "bricklink_id": 43,
+      "ldraw_id": 110,
+      "name": "Violet"
+    },
+    {
+      "bricklink_id": 44,
+      "ldraw_id": 20,
+      "name": "Light Violet"
+    },
+    {
+      "bricklink_id": 46,
+      "ldraw_id": 21,
+      "name": "Glow In Dark Opaque"
+    },
+    {
+      "bricklink_id": 47,
+      "ldraw_id": 5,
+      "name": "Dark Pink"
+    },
+    {
+      "bricklink_id": 48,
+      "ldraw_id": 378,
+      "name": "Sand Green"
+    },
+    {
+      "bricklink_id": 49,
+      "ldraw_id": 503,
+      "name": "Very Light Gray"
+    },
+    {
+      "bricklink_id": 50,
+      "ldraw_id": 45,
+      "name": "Trans-Dark Pink"
+    },
+    {
+      "bricklink_id": 51,
+      "ldraw_id": 37,
+      "name": "Trans-Purple"
+    },
+    {
+      "bricklink_id": 54,
+      "ldraw_id": 373,
+      "name": "Sand Purple"
+    },
+    {
+      "bricklink_id": 55,
+      "ldraw_id": 379,
+      "name": "Sand Blue"
+    },
+    {
+      "bricklink_id": 56,
+      "ldraw_id": 77,
+      "name": "Rose Pink"
+    },
+    {
+      "bricklink_id": 58,
+      "ldraw_id": 335,
+      "name": "Sand Red"
+    },
+    {
+      "bricklink_id": 59,
+      "ldraw_id": 320,
+      "name": "Dark Red"
+    },
+    {
+      "bricklink_id": 60,
+      "ldraw_id": 79,
+      "name": "Milky White"
+    },
+    {
+      "bricklink_id": 61,
+      "ldraw_id": 142,
+      "name": "Pearl Light Gold"
+    },
+    {
+      "bricklink_id": 62,
+      "ldraw_id": 9,
+      "name": "Light Blue"
+    },
+    {
+      "bricklink_id": 63,
+      "ldraw_id": 272,
+      "name": "Dark Blue"
+    },
+    {
+      "bricklink_id": 65,
+      "ldraw_id": 82,
+      "name": "Metallic Gold"
+    },
+    {
+      "bricklink_id": 66,
+      "ldraw_id": 135,
+      "name": "Pearl Light Gray"
+    },
+    {
+      "bricklink_id": 67,
+      "ldraw_id": 80,
+      "name": "Metallic Silver"
+    },
+    {
+      "bricklink_id": 68,
+      "ldraw_id": 484,
+      "name": "Dark Orange"
+    },
+    {
+      "bricklink_id": 69,
+      "ldraw_id": 28,
+      "name": "Dark Tan"
+    },
+    {
+      "bricklink_id": 70,
+      "ldraw_id": 81,
+      "name": "Metallic Green"
+    },
+    {
+      "bricklink_id": 71,
+      "ldraw_id": 26,
+      "name": "Magenta"
+    },
+    {
+      "bricklink_id": 72,
+      "ldraw_id": 313,
+      "name": "Maersk Blue"
+    },
+    {
+      "bricklink_id": 73,
+      "ldraw_id": 112,
+      "name": "Medium Violet"
+    },
+    {
+      "bricklink_id": 74,
+      "ldraw_id": 143,
+      "name": "Trans-Medium Blue"
+    },
+    {
+      "bricklink_id": 76,
+      "ldraw_id": 115,
+      "name": "Medium Lime"
+    },
+    {
+      "bricklink_id": 77,
+      "ldraw_id": 148,
+      "name": "Pearl Dark Gray"
+    },
+    {
+      "bricklink_id": 78,
+      "ldraw_id": 137,
+      "name": "Pearl Sand Blue"
+    },
+    {
+      "bricklink_id": 80,
+      "ldraw_id": 288,
+      "name": "Dark Green"
+    },
+    {
+      "bricklink_id": 81,
+      "ldraw_id": 178,
+      "name": "Flat Dark Gold"
+    },
+    {
+      "bricklink_id": 84,
+      "ldraw_id": 134,
+      "name": "Copper"
+    },
+    {
+      "bricklink_id": 85,
+      "ldraw_id": 72,
+      "name": "Dark Bluish Gray"
+    },
+    {
+      "bricklink_id": 86,
+      "ldraw_id": 71,
+      "name": "Light Bluish Gray"
+    },
+    {
+      "bricklink_id": 87,
+      "ldraw_id": 232,
+      "name": "Sky Blue"
+    },
+    {
+      "bricklink_id": 88,
+      "ldraw_id": 70,
+      "name": "Reddish Brown"
+    },
+    {
+      "bricklink_id": 89,
+      "ldraw_id": 85,
+      "name": "Dark Purple"
+    },
+    {
+      "bricklink_id": 90,
+      "ldraw_id": 78,
+      "name": "Light Nougat"
+    },
+    {
+      "bricklink_id": 91,
+      "ldraw_id": 86,
+      "name": "Light Brown"
+    },
+    {
+      "bricklink_id": 93,
+      "ldraw_id": 69,
+      "name": "Light Purple"
+    },
+    {
+      "bricklink_id": 94,
+      "ldraw_id": 351,
+      "name": "Medium Dark Pink"
+    },
+    {
+      "bricklink_id": 95,
+      "ldraw_id": 179,
+      "name": "Flat Silver"
+    },
+    {
+      "bricklink_id": 96,
+      "ldraw_id": 68,
+      "name": "Very Light Orange"
+    },
+    {
+      "bricklink_id": 97,
+      "ldraw_id": 112,
+      "name": "Royal Blue"
+    },
+    {
+      "bricklink_id": 98,
+      "ldraw_id": 182,
+      "name": "Trans-Orange"
+    },
+    {
+      "bricklink_id": 99,
+      "ldraw_id": 151,
+      "name": "Very Light Bluish Gray"
+    },
+    {
+      "bricklink_id": 103,
+      "ldraw_id": 226,
+      "name": "Bright Light Yellow"
+    },
+    {
+      "bricklink_id": 104,
+      "ldraw_id": 29,
+      "name": "Bright Pink"
+    },
+    {
+      "bricklink_id": 105,
+      "ldraw_id": 212,
+      "name": "Bright Light Blue"
+    },
+    {
+      "bricklink_id": 107,
+      "ldraw_id": 230,
+      "name": "Trans-Pink"
+    },
+    {
+      "bricklink_id": 108,
+      "ldraw_id": 35,
+      "name": "Trans-Bright Green"
+    },
+    {
+      "bricklink_id": 109,
+      "ldraw_id": 23,
+      "name": "Dark Royal Blue"
+    },
+    {
+      "bricklink_id": 110,
+      "ldraw_id": 191,
+      "name": "Bright Light Orange"
+    },
+    {
+      "bricklink_id": 118,
+      "ldraw_id": 294,
+      "name": "Glow In Dark Trans"
+    },
+    {
+      "bricklink_id": 121,
+      "ldraw_id": 54,
+      "name": "Trans-Neon Yellow"
+    },
+    {
+      "bricklink_id": 122,
+      "ldraw_id": 64,
+      "name": "Chrome Black"
+    },
+    {
+      "bricklink_id": 150,
+      "ldraw_id": 84,
+      "name": "Medium Nougat"
+    },
+    {
+      "bricklink_id": 151,
+      "ldraw_id": 133,
+      "name": "Speckle Black-Gold"
+    },
+    {
+      "bricklink_id": 152,
+      "ldraw_id": 323,
+      "name": "Light Aqua"
+    },
+    {
+      "bricklink_id": 153,
+      "ldraw_id": 321,
+      "name": "Dark Azure"
+    },
+    {
+      "bricklink_id": 154,
+      "ldraw_id": 31,
+      "name": "Lavender (154)"
+    },
+    {
+      "bricklink_id": 155,
+      "ldraw_id": 326,
+      "name": "Olive Green"
+    },
+    {
+      "bricklink_id": 156,
+      "ldraw_id": 322,
+      "name": "Medium Azure"
+    },
+    {
+      "bricklink_id": 157,
+      "ldraw_id": 30,
+      "name": "Medium Lavender"
+    },
+    {
+      "bricklink_id": 158,
+      "ldraw_id": 158,
+      "name": "Yellowish Green"
+    },
+    {
+      "bricklink_id": 159,
+      "ldraw_id": 1000,
+      "name": "Glow In Dark White"
+    },
+    {
+      "bricklink_id": 161,
+      "ldraw_id": 1066,
+      "name": "Dark Yellow"
+    },
+    {
+      "bricklink_id": 164,
+      "ldraw_id": 231,
+      "name": "Trans-Light Orange"
+    },
+    {
+      "bricklink_id": 166,
+      "ldraw_id": 166,
+      "name": "Neon Green"
+    },
+    {
+      "bricklink_id": 167,
+      "ldraw_id": 1136,
+      "name": "Reddish Orange"
+    },
+    {
+      "bricklink_id": 168,
+      "ldraw_id": 1138,
+      "name": "Umber"
+    },
+    {
+      "bricklink_id": 169,
+      "ldraw_id": 1137,
+      "name": "Sienna"
+    },
+    {
+      "bricklink_id": 172,
+      "ldraw_id": 1091,
+      "name": "Warm Yellowish Orange"
+    },
+    {
+      "bricklink_id": 174,
+      "ldraw_id": 1147,
+      "name": "Blue Violet"
+    },
+    {
+      "bricklink_id": 175,
+      "ldraw_id": 1146,
+      "name": "Warm Pink"
+    },
+    {
+      "bricklink_id": 220,
+      "ldraw_id": 353,
+      "name": "Coral"
+    },
+    {
+      "bricklink_id": 221,
+      "ldraw_id": 1058,
+      "name": "Trans-Light Green"
+    },
+    {
+      "bricklink_id": 222,
+      "ldraw_id": 1052,
+      "name": "Glitter Trans-Orange"
+    },
+    {
+      "bricklink_id": 223,
+      "ldraw_id": 1053,
+      "name": "Satin Trans-Light Blue"
+    },
+    {
+      "bricklink_id": 224,
+      "ldraw_id": 1054,
+      "name": "Satin Trans-Dark Pink"
+    },
+    {
+      "bricklink_id": 225,
+      "ldraw_id": 1067,
+      "name": "Dark Nougat"
+    },
+    {
+      "bricklink_id": 226,
+      "ldraw_id": 1057,
+      "name": "Trans-Light Bright Green"
+    },
+    {
+      "bricklink_id": 227,
+      "ldraw_id": 1007,
+      "name": "Clikits Lavender"
+    },
+    {
+      "bricklink_id": 228,
+      "ldraw_id": 1055,
+      "name": "Satin Trans-Clear"
+    },
+    {
+      "bricklink_id": 229,
+      "ldraw_id": 1056,
+      "name": "Satin Trans-Brown"
+    },
+    {
+      "bricklink_id": 230,
+      "ldraw_id": 1059,
+      "name": "Satin Trans-Purple"
+    },
+    {
+      "bricklink_id": 231,
+      "ldraw_id": 1068,
+      "name": "Dark Salmon"
+    },
+    {
+      "bricklink_id": 232,
+      "ldraw_id": 1061,
+      "name": "Satin Trans-Dark Blue"
+    },
+    {
+      "bricklink_id": 233,
+      "ldraw_id": 1060,
+      "name": "Satin Trans-Bright Green"
+    },
+    {
+      "bricklink_id": 234,
+      "ldraw_id": 44,
+      "name": "Trans-Medium Purple"
+    },
+    {
+      "bricklink_id": 235,
+      "ldraw_id": 189,
+      "name": "Reddish Gold"
+    },
+    {
+      "bricklink_id": 236,
+      "ldraw_id": 1062,
+      "name": "Neon Yellow"
+    },
+    {
+      "bricklink_id": 237,
+      "ldraw_id": 1083,
+      "name": "Bionicle Copper"
+    },
+    {
+      "bricklink_id": 238,
+      "ldraw_id": 1084,
+      "name": "Bionicle Gold"
+    },
+    {
+      "bricklink_id": 240,
+      "ldraw_id": 370,
+      "name": "Medium Brown"
+    },
+    {
+      "bricklink_id": 241,
+      "ldraw_id": 217,
+      "name": "Medium Tan"
+    },
+    {
+      "bricklink_id": 244,
+      "ldraw_id": 1073,
+      "name": "Pearl Black"
+    },
+    {
+      "bricklink_id": 246,
+      "ldraw_id": 246,
+      "name": "Light Lilac"
+    },
+    {
+      "bricklink_id": 247,
+      "ldraw_id": 247,
+      "name": "Little Robots Blue"
+    },
+    {
+      "bricklink_id": 250,
+      "ldraw_id": 1092,
+      "name": "Metallic Copper"
+    },
+    {
+      "bricklink_id": 251,
+      "ldraw_id": 1095,
+      "name": "Trans-Black"
+    },
+    {
+      "bricklink_id": 253,
+      "ldraw_id": 1071,
+      "name": "Pearl Green"
+    }
+  ]
+}

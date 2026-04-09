@@ -1,0 +1,32 @@
+Part ID,Type,LDraw ID,Color Code,Color Name,Count,Unit Cost,Total Cost
+brick_1x1x1,brick,3005,0,Black,108,1.00,108.00
+brick_1x1x1,brick,3005,19,Sand Yellow,2,1.00,2.00
+brick_1x1x1,brick,3005,70,Reddish Brown,667,1.00,667.00
+brick_1x1x1,brick,3005,71,Light Stone Grey,59,1.00,59.00
+brick_1x1x1,brick,3005,72,Dark Stone Grey,32,1.00,32.00
+brick_1x1x1,brick,3005,84,Medium Nougat,57,1.00,57.00
+brick_1x1x1,brick,3005,92,Nougat,21,1.00,21.00
+brick_1x1x1,brick,3005,272,Earth Blue,231,1.00,231.00
+brick_1x1x1,brick,3005,288,Earth Green,80,1.00,80.00
+brick_2x2x1,brick,3003,0,Black,3,1.00,3.00
+brick_2x2x1,brick,3003,70,Reddish Brown,54,1.00,54.00
+brick_2x2x1,brick,3003,71,Light Stone Grey,1,1.00,1.00
+brick_2x2x1,brick,3003,84,Medium Nougat,1,1.00,1.00
+brick_2x2x1,brick,3003,92,Nougat,2,1.00,2.00
+brick_2x2x1,brick,3003,272,Earth Blue,13,1.00,13.00
+brick_2x2x1,brick,3003,288,Earth Green,15,1.00,15.00
+plate_1x1x1,plate,3024,0,Black,7,0.40,2.80
+plate_1x1x1,plate,3024,70,Reddish Brown,119,0.40,47.60
+plate_1x1x1,plate,3024,71,Light Stone Grey,32,0.40,12.80
+plate_1x1x1,plate,3024,72,Dark Stone Grey,3,0.40,1.20
+plate_1x1x1,plate,3024,84,Medium Nougat,21,0.40,8.40
+plate_1x1x1,plate,3024,92,Nougat,5,0.40,2.00
+plate_1x1x1,plate,3024,272,Earth Blue,11,0.40,4.40
+plate_1x1x1,plate,3024,288,Earth Green,7,0.40,2.80
+plate_2x2x1,plate,3022,70,Reddish Brown,3,0.40,1.20
+plate_2x2x1,plate,3022,71,Light Stone Grey,1,0.40,0.40
+plate_2x2x1,plate,3022,84,Medium Nougat,1,0.40,0.40
+
+TOTAL,,,,,1556,,1430.00
+Unique parts,4
+Unique colors,9
